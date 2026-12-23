@@ -4,7 +4,6 @@
 
 A 3D non-holonomic path-planning and 6-DOF nonlinear flight simulation framework for dual fixed-wing UAVs operating in obstacle-rich environments.
 
-> **Note:** Full source code and thesis documentation are kept private per institutional guidelines. Happy to walk through the architecture, equations, and live simulations during technical interviews.
 
 ---
 
